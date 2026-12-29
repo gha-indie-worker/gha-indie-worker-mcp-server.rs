@@ -13,11 +13,7 @@
 .env
 .env.*
 !.env.example
-
 # BEGIN ores-sops dotenv policy — see env/README.md
-.env
-.env.*
-!.env.example
 *.env
 **/*.env
 env/dec
@@ -31,27 +27,17 @@ env/dec/
 keys.txt
 sops-private*.txt
 # END ores-sops dotenv policy
-
 # Local temporary directories and repository-owned worktrees
 tmp/
 temp/
 # Repository-local temporary data and authorized Git worktrees
 tmp/worktrees
 temp/worktrees
-
 # machine-local symlink to ORESoftware/my-ai AGENTS.md; never committed
 .ores/
-
 # ORESoftware SOPS dotenv ignore contract (ORESoftware/.github docs/sops-environment-standard.md)
-*.env
 */*.env
 */**/*.env
-.env.*
 *.env.*
-!.env.example
-
-/env/dec/
-
-/env/enc/*
-!/env/enc/dev.env.enc
-!/env/enc/prod.env.enc
+# build output (DEN-3945 conformance): never tracked
+target/
